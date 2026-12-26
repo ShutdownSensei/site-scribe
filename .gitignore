@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# keep real chats and reports out of the repository
+*_report.xlsx
+!examples/sample_report.xlsx
+!examples/sample_report_ios.xlsx
+*.zip
+private/
